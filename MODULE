@@ -1,0 +1,33 @@
+def student_details():
+    print("STUDENT DETAILS")
+    print("Name: Vidhya")
+    print("Roll Number: 101")
+    print("Department: Computer Science")
+
+def calculate_total(m1, m2, m3):
+    return m1 + m2 + m3
+
+def calculate_average(m1, m2, m3):
+    return (m1 + m2 + m3) / 3
+
+import student
+
+print("STUDENT MANAGEMENT SYSTEM")
+print("--------------------------")
+
+student.student_details()
+
+m1 = 85
+m2 = 90
+m3 = 95
+
+print("\nSTUDENT MARKS")
+print("Python:", m1)
+print("Java:", m2)
+print("DBMS:", m3)
+
+total = student.calculate_total(m1, m2, m3)
+average = student.calculate_average(m1, m2, m3)
+
+print("\nTotal Marks:", total)
+print("Average Marks:", average)
